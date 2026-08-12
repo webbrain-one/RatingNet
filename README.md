@@ -1,3 +1,5 @@
+
+
 # Chess Rating Estimation from Moves and Clock Times Using a CNN-LSTM
 
 **Authors**: Michael Omori (ORCID: [0009-0000-4632-9272](https://orcid.org/0009-0000-4632-9272)), Prasad Tadepalli (ORCID: [0000-0003-2736-3912](https://orcid.org/0000-0003-2736-3912))  
@@ -19,7 +21,7 @@ conda activate rating_env
 conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
 pip install scikit-learn==1.3.2
 conda install tensorboard
-pip install chess==1.10.0
+pip install chess==1.10.0 numpy
 ```
 
 You can download games from https://database.lichess.org/ in the .pgn.zst format.
